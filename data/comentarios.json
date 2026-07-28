@@ -1,0 +1,44 @@
+[
+    {
+        "id": "c_6a680dc342a1c5.98524895",
+        "nombre": "Juan Francisco de mota",
+        "correo": "motadjuan@icloud.com",
+        "mensaje": "2020-9628",
+        "fecha": "2026-07-28T02:02:43+00:00"
+    },
+    {
+        "id": "c_6a67fd7c51a3e4.57026716",
+        "nombre": "Joshwa Soriano",
+        "correo": "programandolenocraft@gmail.com",
+        "mensaje": "HTML no es un lenguaje de programacion",
+        "fecha": "2026-07-28T00:53:16+00:00"
+    },
+    {
+        "id": "c_6a67df6b112137.22572262",
+        "nombre": "Juan de mota",
+        "correo": "motadjuan@icloud.com",
+        "mensaje": "Hello there",
+        "fecha": "2026-07-27T22:44:59+00:00"
+    },
+    {
+        "id": "c_6a67dc83039f13.54144604",
+        "nombre": "José Torres",
+        "correo": "josemigueltorresperalta0606@gmail.com",
+        "mensaje": "Probando codesanbox",
+        "fecha": "2026-07-27T22:32:35Z"
+    },
+    {
+        "id": "c_6a662224765eb5.19384163",
+        "nombre": "Juan Francisco De mota",
+        "correo": "juanfranciscodemota@gmail.com",
+        "mensaje": "Prueba",
+        "fecha": "2026-07-26T15:05:08Z"
+    },
+    {
+        "id": "c_6a661e9769c3a4.53749573",
+        "nombre": "Juan De Mota",
+        "correo": "juanfranciscodemota@gmail.com",
+        "mensaje": "lorem ipsum",
+        "fecha": "2026-07-26 16:49:59"
+    }
+]
